@@ -164,6 +164,7 @@ h1 {
 .panel-when { color: var(--accent); font-size: .85rem; font-weight: 600; letter-spacing: .04em; margin-bottom: 10px; }
 .panel h3 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; margin-bottom: 4px; }
 .panel p:not(.panel-when) { color: var(--muted); }
+.language-proficiency { margin-top: 20px; color: var(--muted); }
 .stat { margin-top: 18px; }
 .stat span { font-family: var(--serif); font-size: 2.2rem; color: var(--text); margin-right: 6px; }
 
